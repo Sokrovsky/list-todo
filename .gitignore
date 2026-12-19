@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.chrome-profile/
+.edge-cdp/
+.npm-cache/
+*.log
+scripts/publish-github.mjs
+.DS_Store
+Thumbs.db
